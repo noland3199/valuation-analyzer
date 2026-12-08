@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.edgar_cache/
+valuation_results.csv
